@@ -1,0 +1,57 @@
+# ============================
+# OS-specific ignores
+# ============================
+.DS_Store
+Thumbs.db
+
+# ============================
+# IntelliJ IDEA specific files
+# ============================
+.idea/
+*.iml
+*.iws
+out/
+*.ipr
+
+*.db
+*.sqlite
+sandbox/
+
+# ============================
+# VSCode specific files
+# ============================
+.vscode/
+*.code-workspace
+
+# ============================
+# Python-specific ignores
+# ============================
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pdb
+*.swp
+
+# Virtual environments
+venv/
+.env
+env/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Python Packaging
+build/
+dist/
+*.egg-info/
+pip-wheel-metadata/
+
+# Logs and debug files
+logs/
+*.log
+
+# Git metadata
+*.orig
+/data/
+/etl/

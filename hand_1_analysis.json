@@ -1,0 +1,103 @@
+{
+  "hand_number": 1,
+  "basic_info": {
+    "timestamp": "2025-11-03T18:38:36.030392",
+    "blinds": "$5/$10",
+    "starting_pot": 0,
+    "final_pot": 30,
+    "num_players": 3,
+    "dealer_position": 0,
+    "phases_played": [
+      "pre_flop",
+      "flop",
+      "turn",
+      "river"
+    ],
+    "winner_names": [
+      "Alice"
+    ],
+    "pot_distribution": {
+      "Alice": 30
+    }
+  },
+  "summary": "HandSummary(hand_number=1, winner_names=['Alice'], pot_size=30, num_players=3, phases_reached=['pre_flop', 'flop', 'turn', 'river'], key_actions=[], biggest_pot_contribution=('', 0))",
+  "detailed_actions": [
+    {
+      "phase": "pre_flop",
+      "pot_before": 15,
+      "pot_after": 15,
+      "community_cards": [],
+      "actions": []
+    },
+    {
+      "phase": "flop",
+      "pot_before": 30,
+      "pot_after": 30,
+      "community_cards": [
+        "Q\u2666",
+        "Q\u2663",
+        "A\u2665"
+      ],
+      "actions": []
+    },
+    {
+      "phase": "turn",
+      "pot_before": 30,
+      "pot_after": 30,
+      "community_cards": [
+        "Q\u2666",
+        "Q\u2663",
+        "A\u2665",
+        "6\u2665"
+      ],
+      "actions": []
+    },
+    {
+      "phase": "river",
+      "pot_before": 30,
+      "pot_after": 30,
+      "community_cards": [
+        "Q\u2666",
+        "Q\u2663",
+        "A\u2665",
+        "6\u2665",
+        "4\u2665"
+      ],
+      "actions": []
+    }
+  ],
+  "betting_patterns": {
+    "total_raises": 0,
+    "total_calls": 0,
+    "total_folds": 0,
+    "total_checks": 0,
+    "most_aggressive_player": "",
+    "most_passive_player": "",
+    "aggression_by_phase": {
+      "pre_flop": {
+        "raises": 0,
+        "calls": 0,
+        "folds": 0,
+        "checks": 0
+      },
+      "flop": {
+        "raises": 0,
+        "calls": 0,
+        "folds": 0,
+        "checks": 0
+      },
+      "turn": {
+        "raises": 0,
+        "calls": 0,
+        "folds": 0,
+        "checks": 0
+      },
+      "river": {
+        "raises": 0,
+        "calls": 0,
+        "folds": 0,
+        "checks": 0
+      }
+    }
+  }
+}
